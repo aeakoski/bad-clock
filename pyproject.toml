@@ -1,0 +1,10 @@
+[project]
+name = "ntp-servers"
+version = "0.1.0"
+description = "Educational NTP servers - manual and Geiger counter powered"
+requires-python = ">=3.8"
+dependencies = [
+    "ntplib>=0.4.0",
+    "pyserial>=3.5",
+]
+
