@@ -18,6 +18,12 @@ uv sync
 
 ## Servers
 
+### 0. Connection from the outside workd
+```bash
+sudo iptables -t nat -A PREROUTING -p udp --dport 123 -j REDIRECT --to-port 1234
+```
+
+
 ### 1. `main.py` - Manual Key-Press NTP Server
 A simple NTP server that gets its time from manual key presses. Press 'f' to update the time.
 
